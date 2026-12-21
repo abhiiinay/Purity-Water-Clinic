@@ -13,9 +13,6 @@
 
 .clients__title {
   flex: 0 0 auto;
-  font-weight: 800;
-  font-size: 26px;
-  letter-spacing: -0.02em;
 }
 
 .clients__logos {
@@ -46,10 +43,6 @@
     gap: 24px;
     justify-content: center;
     text-align: center;
-  }
-
-  .clients__title {
-    font-size: 22px;
   }
 
   .clients__logos {

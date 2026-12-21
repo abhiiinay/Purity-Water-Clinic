@@ -5,7 +5,7 @@ export default function Clients() {
   return (
     <section id="clients" className="clients">
       <div className="container clients__inner">
-        <h2 className="clients__title" data-reveal="">
+        <h2 className="section-title clients__title" data-reveal="">
           Our <span className="title-accent">Clients</span>
         </h2>
         <ul className="clients__logos">
