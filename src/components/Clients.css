@@ -1,0 +1,63 @@
+.clients {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.clients__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px 56px;
+  padding-block: 56px;
+}
+
+.clients__title {
+  flex: 0 0 auto;
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.clients__logos {
+  flex: 1 1 640px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: 32px 48px;
+}
+
+.clients__logos img {
+  width: auto;
+  max-width: 100%;
+  max-height: var(--logo-h, 64px);
+  object-fit: contain;
+  /* Removes the logos' white backgrounds against the page */
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 699px) {
+  .clients__inner {
+    padding-block: 44px;
+    gap: 24px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .clients__title {
+    font-size: 22px;
+  }
+
+  .clients__logos {
+    flex-basis: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .clients__logos img {
+    max-height: calc(var(--logo-h, 64px) * 0.78);
+  }
+}

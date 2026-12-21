@@ -1,0 +1,170 @@
+.booking {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+.booking__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  padding-block: 112px;
+}
+
+.booking__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 64px;
+}
+
+.booking__intro {
+  flex: 1 1 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking__title {
+  color: #ffffff;
+}
+
+.booking__text {
+  max-width: 520px;
+  font-size: 19px;
+  color: var(--on-navy);
+}
+
+.booking__call {
+  min-height: 58px;
+}
+
+/* Steps: a horizontal track on wide screens */
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.step__track {
+  display: flex;
+  align-items: center;
+}
+
+.step__num {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1.5px solid #4c7aa6;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.step__line {
+  flex: 1;
+  height: 1px;
+  margin-left: 16px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.step:last-child .step__num {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.step:last-child .step__line {
+  display: none;
+}
+
+.step__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Phone: a vertical timeline */
+@media (max-width: 759px) {
+  .booking__inner {
+    gap: 36px;
+    padding-block: 56px;
+  }
+
+  .booking__head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .booking__intro {
+    flex: none;
+    min-width: 0;
+    gap: 12px;
+  }
+
+  .booking__text {
+    font-size: 16.5px;
+    line-height: 1.58;
+  }
+
+  .booking__call {
+    width: 100%;
+    min-height: 54px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .step {
+    position: relative;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 28px;
+  }
+
+  .step:last-child {
+    padding-bottom: 0;
+  }
+
+  .step__num {
+    width: 46px;
+    height: 46px;
+    font-size: 16px;
+  }
+
+  .step__line {
+    display: none;
+  }
+
+  .step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 22.5px;
+    top: 52px;
+    bottom: 6px;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  .step__title {
+    padding-top: 10px;
+    font-size: 18px;
+    line-height: 1.35;
+  }
+}

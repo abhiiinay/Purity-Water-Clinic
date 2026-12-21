@@ -1,0 +1,107 @@
+.why {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 56px 96px;
+  padding-block: 128px 120px;
+}
+
+.why__text {
+  flex: 1 1 480px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.why__label {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.why__title {
+  font-weight: 800;
+  font-size: clamp(36px, 4.4vw, 60px);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.why__body {
+  max-width: 560px;
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.6;
+  color: #2f4154;
+}
+
+.why__media {
+  flex: 1 1 400px;
+  min-width: 0;
+  max-width: 500px;
+  aspect-ratio: 7 / 8;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--blue-soft);
+}
+
+.why__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  /* Turns the photo's white backdrop into the frame's light blue */
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 959px) {
+  .why {
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: 72px;
+    gap: 36px;
+  }
+
+  .why__text {
+    flex: none;
+    gap: 14px;
+  }
+
+  .why__media {
+    flex: none;
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+    border-radius: 22px;
+  }
+}
+
+@media (max-width: 559px) {
+  .why {
+    padding-block: 56px;
+    gap: 28px;
+  }
+
+  .why__label {
+    font-size: 14.5px;
+  }
+
+  .why__title {
+    font-size: clamp(30px, 8.2vw, 40px);
+  }
+
+  .why__body {
+    font-size: 16.5px;
+    line-height: 1.62;
+  }
+
+  .why__media {
+    aspect-ratio: 4 / 4.2;
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1179px) {
+  .why {
+    gap: 48px 56px;
+  }
+}

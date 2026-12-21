@@ -1,0 +1,29 @@
+import { products } from '../data/content';
+import './Products.css';
+
+export default function Products() {
+  return (
+    <section id="products" className="container products">
+      <h2 className="section-title" data-reveal="">Our products</h2>
+      <ul className="products__grid">
+        {products.map((product, index) => (
+          <li key={product.title} data-reveal="" style={{ '--reveal-delay': `${index * 80}ms` }}>
+            <a href="#contact" className="product">
+              <div className="product__media">
+                <img
+                  src={product.image}
+                  alt={product.alt}
+                  loading="lazy"
+                  decoding="async"
+                  style={product.position ? { objectPosition: product.position } : undefined}
+                />
+              </div>
+              <h3 className="product__title">{product.title}</h3>
+              <p className="product__text">{product.text}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
