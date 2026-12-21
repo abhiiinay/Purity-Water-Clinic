@@ -4,7 +4,9 @@ import './Products.css';
 export default function Products() {
   return (
     <section id="products" className="container products">
-      <h2 className="section-title" data-reveal="">Our products</h2>
+      <h2 className="section-title" data-reveal="">
+        Our <span className="title-accent">Products</span>
+      </h2>
       <ul className="products__grid">
         {products.map((product, index) => (
           <li key={product.title} data-reveal="" style={{ '--reveal-delay': `${index * 80}ms` }}>
@@ -13,6 +15,8 @@ export default function Products() {
                 <img
                   src={product.image}
                   alt={product.alt}
+                  width={product.size[0]}
+                  height={product.size[1]}
                   loading="lazy"
                   decoding="async"
                   style={product.position ? { objectPosition: product.position } : undefined}

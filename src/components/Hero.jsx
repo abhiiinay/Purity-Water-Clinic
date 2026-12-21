@@ -1,4 +1,5 @@
-import heroImg from '../assets/images/hero-girl.jpg';
+import heroImg from '../assets/images/hero-girl.webp';
+import heroImgSmall from '../assets/images/hero-girl-800.webp';
 import { hero } from '../data/content';
 import './Hero.css';
 
@@ -20,6 +21,8 @@ export default function Hero() {
       <img
         className="hero__photo"
         src={heroImg}
+        srcSet={`${heroImgSmall} 800w, ${heroImg} 1378w`}
+        sizes="(max-width: 1179px) min(100vw, 680px), 1000px"
         alt="A young girl drinking a glass of water"
         width="1378"
         height="1142"

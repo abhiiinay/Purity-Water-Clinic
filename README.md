@@ -29,11 +29,14 @@ src/
 
 ## Before going live
 
-- **Map:** `contact.mapEmbedUrl` in `src/data/content.js` searches for the address.
-  For an exact pin, open your Google Maps listing → Share → Embed a map, and paste the `src` URL there.
+- **Map:** the pin uses `contact.mapLocation` in `src/data/content.js` (the clinic's position from its
+  Google Maps listing). The "Open in Google Maps" button uses `contact.mapLink`.
+- **Domain:** `index.html`, `public/robots.txt` and `public/sitemap.xml` use `https://puritywaterclinic.com/`.
+  Change them if the site goes live on a different address.
+- **Search Console:** after launch, add the site in Google Search Console and submit `sitemap.xml`.
 - **WhatsApp:** uses the same number as the phone line (`wa.me/919544336002`). Change `whatsappHref`
   and `whatsappDisplay` if it is different.
-- **Logo:** `logo.png` is only 208px wide. A larger PNG or an SVG of the logo will look sharper on phones.
+- **Logo:** `logo.webp` is only 208px wide. A larger PNG or an SVG of the logo will look sharper on phones.
 
 ## Responsive behaviour
 

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import logo from '../assets/images/logo.png';
+import logo from '../assets/images/logo.webp';
 import Icon from './Icon';
 import { contact, navLinks } from '../data/content';
 import './Header.css';
@@ -8,6 +8,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef(null);
+  const drawerCloseRef = useRef(null);
 
   // Subtle elevated header look after scrolling past the top bar.
   useEffect(() => {
@@ -22,6 +23,9 @@ export default function Header() {
     if (!open) return undefined;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    // Move keyboard focus into the drawer once it is visible (it fades in), so Tab
+    // doesn't wander through the page behind it.
+    const focusTimer = setTimeout(() => drawerCloseRef.current?.focus({ preventScroll: true }), 60);
 
     const onKey = (event) => {
       if (event.key === 'Escape') {
@@ -31,6 +35,7 @@ export default function Header() {
     };
     window.addEventListener('keydown', onKey);
     return () => {
+      clearTimeout(focusTimer);
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKey);
     };
@@ -115,6 +120,7 @@ export default function Header() {
           </a>
           <button
             type="button"
+            ref={drawerCloseRef}
             className="drawer__close"
             aria-label="Close menu"
             onClick={() => {

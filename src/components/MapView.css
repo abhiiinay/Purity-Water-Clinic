@@ -1,0 +1,35 @@
+/* Loaded together with the map, after Leaflet's stylesheet, so these settings win over its defaults. */
+
+.contact__map-canvas.leaflet-container {
+  background: #e9ecee;
+  font-family: var(--font-body);
+}
+
+/* Calmer map colours, closer to the site palette */
+.contact__map-canvas .leaflet-tile-pane {
+  filter: saturate(0.6) contrast(0.97);
+}
+
+.contact__map-canvas .leaflet-control-attribution {
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Finger-sized zoom buttons */
+.contact__map-canvas .leaflet-bar a {
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.map-pin {
+  background: none;
+  border: 0;
+}
+
+.map-pin svg {
+  display: block;
+  filter: drop-shadow(0 4px 6px rgba(13, 25, 39, 0.3));
+}

@@ -128,6 +128,11 @@ section[id] {
   letter-spacing: -0.03em;
 }
 
+/* Second word of a section heading, e.g. "Our products" */
+.title-accent {
+  color: var(--blue);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

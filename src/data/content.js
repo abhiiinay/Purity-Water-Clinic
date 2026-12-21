@@ -1,13 +1,13 @@
 // All site text and contact details live here, so they can be edited in one place.
 
-import domesticImg from '../assets/images/product-domestic.jpg';
-import commercialImg from '../assets/images/product-commercial.jpg';
-import industrialImg from '../assets/images/product-industrial.jpg';
-import totalHouseImg from '../assets/images/product-total-house.jpg';
-import peekayLogo from '../assets/images/clients/peekay.png';
-import markazLogo from '../assets/images/clients/markaz.png';
-import xylemLogo from '../assets/images/clients/xylem.png';
-import bobyLogo from '../assets/images/clients/boby.png';
+import domesticImg from '../assets/images/product-domestic.webp';
+import commercialImg from '../assets/images/product-commercial.webp';
+import industrialImg from '../assets/images/product-industrial.webp';
+import totalHouseImg from '../assets/images/product-total-house.webp';
+import peekayLogo from '../assets/images/clients/peekay.webp';
+import markazLogo from '../assets/images/clients/markaz.webp';
+import xylemLogo from '../assets/images/clients/xylem.webp';
+import bobyLogo from '../assets/images/clients/boby.webp';
 
 export const contact = {
   phoneDisplay: '+91 9544 336 002',
@@ -19,9 +19,10 @@ export const contact = {
   location: 'Mukkam, Kozhikode, Kerala, 673602',
   address: '14/373 E, KB Building, Ground Floor, near KSEB, Mukkam, Kozhikode, Kerala 673602',
   shortAddress: 'Mukkam, Kozhikode, Kerala 673602',
-  // Replace with your own embed link: Google Maps → your listing → Share → Embed a map → copy the src="…" URL.
-  mapEmbedUrl:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.1845674084166!2d75.98943967570752!3d11.32121644890763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba643fea27adc45%3A0x1b8a9e9148eb0b90!2sPurity%20Water%20Clinic!5e0!3m2!1sen!2sin!4v1797848623578!5m2!1sen!2sin',
+  // Pin position on the map: the clinic's exact location from its Google Maps listing.
+  mapLocation: { lat: 11.3212112, lng: 75.9920146 },
+  // Opens your Google Maps listing (directions, reviews, photos).
+  mapLink: 'https://maps.google.com/?cid=1984572932640934800',
 };
 
 export const navLinks = [
@@ -48,14 +49,14 @@ export const socialLinks = [
 ];
 
 export const hero = {
-  title: 'Healthy water, healthy family.',
+  title: 'Healthy Water, Healthy Family.',
   subtitle: 'Drinking good water is the best medicine.',
   primary: { label: 'Discover more', href: '#about' },
   secondary: { label: 'View our services', href: '#services' },
 };
 
 export const whyUs = {
-  label: 'Why us?',
+  label: 'Why Us?',
   title: 'Purity Water Clinic',
   text: 'Purity Water Clinic in Mukkam, Kozhikode, Kerala is focused on providing the best water purifier services to our customers. We are the right platform for you.',
   moreText:
@@ -92,12 +93,14 @@ export const products = [
     title: 'Domestic Water Purifier',
     text: 'RO and UV purifiers for the home, for safe drinking water straight from your kitchen.',
     image: domesticImg,
+    size: [900, 900],
     alt: 'Wave wall-mounted domestic water purifier',
   },
   {
     title: 'Commercial Water Purifiers',
     text: 'High-capacity RO plants and water dispensers for offices, schools, shops and canteens.',
     image: commercialImg,
+    size: [900, 720],
     alt: 'Commercial RO plant beside a stainless-steel water dispenser',
     position: 'center 20%',
   },
@@ -105,12 +108,14 @@ export const products = [
     title: 'Industrial Water Purifier',
     text: 'RO plants for factories, hospitals, hotels and institutions with large daily water needs.',
     image: industrialImg,
+    size: [801, 564],
     alt: 'Industrial RO plant with membrane housings, dosing tanks and pipework',
   },
   {
     title: 'Total House Filtration',
     text: 'Treats iron and hardness at the main inlet, so every tap in the house gets clean water.',
     image: totalHouseImg,
+    size: [900, 900],
     alt: 'Three blue water treatment vessels with digital control valves on a steel frame',
   },
 ];
@@ -132,8 +137,8 @@ export const promises = [
 ];
 
 export const clients = [
-  { name: 'Peekay Steel', logo: peekayLogo, maxHeight: 64 },
-  { name: 'Markaz Knowledge City', logo: markazLogo, maxHeight: 64 },
-  { name: 'Xylem', logo: xylemLogo, maxHeight: 54 },
-  { name: 'Boby Chemmanur International Group', logo: bobyLogo, maxHeight: 92 },
+  { name: 'Peekay Steel', logo: peekayLogo, size: [276, 143], maxHeight: 64 },
+  { name: 'Markaz Knowledge City', logo: markazLogo, size: [358, 151], maxHeight: 64 },
+  { name: 'Xylem', logo: xylemLogo, size: [742, 304], maxHeight: 54 },
+  { name: 'Boby Chemmanur International Group', logo: bobyLogo, size: [227, 261], maxHeight: 92 },
 ];

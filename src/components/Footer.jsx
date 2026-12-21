@@ -1,7 +1,9 @@
-import logo from '../assets/images/logo.png';
+import logo from '../assets/images/logo.webp';
 import Icon from './Icon';
 import { contact, footerLinks, socialLinks } from '../data/content';
 import './Footer.css';
+
+const YEAR = new Date().getFullYear();
 
 export default function Footer() {
   return (
@@ -35,7 +37,7 @@ export default function Footer() {
           </ul>
         </div>
         <div className="footer__bottom">
-          <span>© {new Date().getFullYear()} Purity Water Purifier Clinic</span>
+          <span>© {YEAR} Purity Water Purifier Clinic</span>
           <span>{contact.shortAddress}</span>
         </div>
       </div>

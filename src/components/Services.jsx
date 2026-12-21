@@ -6,7 +6,9 @@ export default function Services() {
   return (
     <section id="services" className="services">
       <div className="container services__inner">
-        <h2 className="section-title" data-reveal="">Our services</h2>
+        <h2 className="section-title" data-reveal="">
+          Our <span className="title-accent">Services</span>
+        </h2>
         <ul className="services__grid">
           {services.map((service, index) => (
             <li

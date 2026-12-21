@@ -1,4 +1,4 @@
-import aboutImg from '../assets/images/about-girl.jpg';
+import aboutImg from '../assets/images/about-girl.webp';
 import { whyUs } from '../data/content';
 import './WhyUs.css';
 
