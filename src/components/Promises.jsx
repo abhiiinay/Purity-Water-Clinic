@@ -4,7 +4,8 @@ import './Promises.css';
 
 export default function Promises() {
   return (
-    <section id="promises" className="container promises" aria-label="Our promises">
+    <section id="promises" className="promises" aria-label="Our promises">
+      <div className="container promises__grid">
       {promises.map((item, index) => (
         <article
           key={item.title}
@@ -24,6 +25,7 @@ export default function Promises() {
           <p className="promise__text">{item.text}</p>
         </article>
       ))}
+      </div>
     </section>
   );
 }

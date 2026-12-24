@@ -1,12 +1,12 @@
 .services {
-  background: var(--blue-soft);
+  background: #ffffff;
 }
 
 .services__inner {
   display: flex;
   flex-direction: column;
-  gap: 56px;
-  padding-block: 112px 120px;
+  gap: 48px;
+  padding-block: 24px 16px;
 }
 
 .services__grid {
@@ -15,40 +15,58 @@
   padding: 0;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 48px 40px;
+  gap: 20px;
 }
 
+/* Each service is a card; the #1 Dealer RO card is solid brand blue */
 .service {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  padding-top: 29px;
-  border-top: 1px solid var(--line-blue);
+  height: 100%;
+  padding: 32px 28px 36px;
+  border-radius: 24px;
+  background: var(--blue-soft);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease;
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
-.service--featured {
-  padding-top: 28px;
-  border-top: 2px solid var(--blue);
+.service.is-visible:hover {
+  transform: translate3d(0, -4px, 0);
+  transition-delay: 0ms;
+  box-shadow: 0 24px 44px -26px rgba(1, 43, 98, 0.35);
 }
 
 .service__top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
-  min-height: 36px;
+  margin-bottom: 14px;
 }
 
-.service__icon {
+.service__icon-tile {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: #ffffff;
   color: var(--blue);
 }
 
 .service__badge {
   flex: none;
-  padding: 5px 11px;
-  border-radius: 8px;
-  background: var(--blue);
-  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--blue);
   font-size: 13px;
   font-weight: 700;
   line-height: 1.3;
@@ -58,12 +76,37 @@
 .service__title {
   font-size: 22px;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  margin: 0;
+  text-wrap: balance;
 }
 
 .service__text {
   font-size: 16px;
+  line-height: 1.62;
   color: var(--text-muted);
+}
+
+.service--featured {
+  background: var(--blue);
+}
+
+.service--featured .service__icon-tile {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.service--featured .service__title {
+  color: #ffffff;
+}
+
+.service--featured .service__text {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service {
+    transition: none;
+  }
 }
 
 @media (max-width: 1099px) {
@@ -72,24 +115,30 @@
   }
 }
 
-@media (max-width: 599px) {
+@media (max-width: 559px) {
   .services__inner {
-    gap: 32px;
-    padding-block: 56px;
+    gap: 28px;
+    padding-block: 0;
   }
 
   .services__grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 14px;
   }
 
   .service {
-    padding-top: 22px;
-    gap: 10px;
+    padding: 26px 22px 28px;
+    border-radius: 20px;
   }
 
-  .service--featured {
-    padding-top: 21px;
+  .service__top {
+    margin-bottom: 6px;
+  }
+
+  .service__icon-tile {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
   }
 
   .service__title {
@@ -98,6 +147,5 @@
 
   .service__text {
     font-size: 15.5px;
-    line-height: 1.58;
   }
 }

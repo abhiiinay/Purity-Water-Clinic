@@ -120,6 +120,21 @@ export const products = [
   },
 ];
 
+// Free water testing (from the shop's Malayalam poster)
+export const waterTesting = {
+  titleLead: 'Free',
+  titleAccent: 'Water Testing',
+  tests: [
+    { name: 'Iron', unit: 'Fe' },
+    { name: 'Hardness', unit: 'CaCO₃' },
+    { name: 'pH', unit: '0–14' },
+    { name: 'TDS', unit: 'ppm' },
+    { name: 'EC', unit: 'µS/cm' },
+  ],
+  text: 'We come to your home and collect the water sample.',
+  area: 'Within 25 km',
+};
+
 export const booking = {
   title: 'How can we help you?',
   text: 'Do you have a question, concern, or require support? We are here to help.',

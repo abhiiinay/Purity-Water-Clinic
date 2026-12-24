@@ -1,3 +1,4 @@
+import Icon from './Icon';
 import { products } from '../data/content';
 import './Products.css';
 
@@ -21,9 +22,14 @@ export default function Products() {
                   decoding="async"
                   style={product.position ? { objectPosition: product.position } : undefined}
                 />
+                <span className="product__go" aria-hidden="true">
+                  <Icon name="arrowUpRight" size={20} strokeWidth={2.2} />
+                </span>
               </div>
-              <h3 className="product__title">{product.title}</h3>
-              <p className="product__text">{product.text}</p>
+              <div className="product__body">
+                <h3 className="product__title">{product.title}</h3>
+                <p className="product__text">{product.text}</p>
+              </div>
             </a>
           </li>
         ))}

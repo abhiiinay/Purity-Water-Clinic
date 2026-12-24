@@ -1,6 +1,6 @@
 .topbar {
-  background: var(--navy);
-  color: var(--on-navy);
+  background: var(--blue);
+  color: #d3e2f4;
   font-size: 13px;
   line-height: 1.5;
 }

@@ -18,7 +18,9 @@ export default function Services() {
               style={{ '--reveal-delay': `${index * 80}ms` }}
             >
               <div className="service__top">
-                <Icon name={service.icon} size={36} strokeWidth={1.6} className="service__icon" />
+                <span className="service__icon-tile">
+                  <Icon name={service.icon} size={30} strokeWidth={1.7} />
+                </span>
                 {service.badge && <span className="service__badge">{service.badge}</span>}
               </div>
               <h3 className="service__title">{service.title}</h3>

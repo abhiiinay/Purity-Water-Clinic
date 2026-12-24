@@ -2,6 +2,9 @@ import Icon from './Icon';
 import { booking, contact } from '../data/content';
 import './Booking.css';
 
+// Icon for each step, in order: book, technician, service
+const stepIcons = ['phone', 'tool', 'clock'];
+
 export default function Booking() {
   return (
     <section id="booking" className="booking">
@@ -20,9 +23,11 @@ export default function Booking() {
         <ol className="steps">
           {booking.steps.map((step, index) => (
             <li key={step} className="step" data-reveal="" style={{ '--reveal-delay': `${index * 100}ms` }}>
-              <div className="step__track">
+              <div className="step__top">
+                <span className="step__icon">
+                  <Icon name={stepIcons[index] || 'clock'} size={26} strokeWidth={1.8} />
+                </span>
                 <span className="step__num">{index + 1}</span>
-                <span className="step__line" aria-hidden="true" />
               </div>
               <h3 className="step__title">{step}</h3>
             </li>

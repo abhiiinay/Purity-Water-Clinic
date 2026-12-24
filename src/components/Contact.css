@@ -23,12 +23,18 @@
   flex-direction: column;
   gap: 24px;
   padding: clamp(28px, 3.5vw, 44px);
-  border-radius: var(--radius-media);
-  background: #ffffff;
-  box-shadow: var(--shadow-float);
+  border-radius: 28px;
+  background: var(--blue);
+  color: #ffffff;
+  box-shadow: 0 40px 80px -32px rgba(1, 30, 70, 0.55);
+}
+
+.contact__card .title-accent {
+  color: var(--sky);
 }
 
 .contact__title {
+  color: #ffffff;
   font-weight: 800;
   font-size: clamp(30px, 3vw, 40px);
   line-height: 1.06;
@@ -45,7 +51,7 @@
   display: flex;
   gap: 16px;
   padding-block: 18px;
-  border-top: 1px solid #edf1f5;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .contact__row:first-child {
@@ -58,13 +64,16 @@
 }
 
 .contact__icon {
-  width: 44px;
-  height: 44px;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
 
 .contact__icon--whatsapp {
-  background: var(--whatsapp-soft);
-  color: #1f8a4c;
+  background: #25a35a;
+  color: #ffffff;
 }
 
 .contact__detail {
@@ -75,12 +84,15 @@
 }
 
 .contact__label {
-  font-size: 16px;
+  color: var(--sky);
+  font-size: 14px;
+  font-weight: 600;
   font-weight: 700;
 }
 
 .contact__value {
   font-size: 16px;
+  color: #ffffff;
 }
 
 .contact__link {
@@ -92,8 +104,9 @@
   font-weight: 600;
 }
 
+.contact__link,
 .contact__link--whatsapp {
-  color: var(--whatsapp);
+  color: #ffffff;
 }
 
 .contact__map {

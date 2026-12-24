@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import WhyUs from './components/WhyUs';
 import Services from './components/Services';
 import Products from './components/Products';
+import WaterTesting from './components/WaterTesting';
 import Booking from './components/Booking';
 import Promises from './components/Promises';
 import Clients from './components/Clients';
@@ -22,6 +23,7 @@ export default function App() {
         <Hero />
         <WhyUs />
         <Services />
+        <WaterTesting />
         <Products />
         <Booking />
         <Promises />

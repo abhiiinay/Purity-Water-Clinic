@@ -31,12 +31,21 @@
   animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+.hero__title-accent {
+  display: block;
+  color: var(--sky);
+}
+
 .hero__subtitle {
   max-width: 460px;
   font-size: clamp(18px, 1.6vw, 21px);
   line-height: 1.5;
   color: #c3d2e2;
   animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.hero__primary {
+  color: var(--blue);
 }
 
 .hero__actions {
