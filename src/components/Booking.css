@@ -4,36 +4,10 @@
 }
 
 .booking__inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 96px;
-  padding-block: 112px;
-}
-
-.booking__main {
   display: flex;
   flex-direction: column;
   gap: 72px;
-  min-width: 0;
-}
-
-/* The brand drop, large, on the right of the band */
-.booking__mark {
-  height: clamp(340px, 29vw, 420px);
-  width: auto;
-  margin-block: -40px;
-}
-
-/* Below desktop width the band keeps its text-only layout */
-@media (max-width: 1179px) {
-  .booking__inner {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .booking__mark {
-    display: none;
-  }
+  padding-block: 112px;
 }
 
 .booking__head {
@@ -63,18 +37,6 @@
 
 .booking__call {
   min-height: 58px;
-}
-
-/* With the drop beside it, the call button sits under the text */
-@media (min-width: 1180px) {
-  .booking__head {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .booking__intro {
-    flex: none;
-  }
 }
 
 /* Steps: a horizontal track on wide screens */
@@ -137,11 +99,8 @@
 /* Phone: a vertical timeline */
 @media (max-width: 759px) {
   .booking__inner {
-    padding-block: 56px;
-  }
-
-  .booking__main {
     gap: 36px;
+    padding-block: 56px;
   }
 
   .booking__head {

@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__inner" data-reveal="fade">
         <div className="footer__top">
-          <img src={logo} alt="Purity Water Purifier Clinic" width="166" height="44" loading="lazy" />
+          <img src={logo} alt="Purity Water Clinic" width="138" height="52" loading="lazy" />
           <nav aria-label="Footer">
             <ul className="footer__links">
               {footerLinks.map((link) => (

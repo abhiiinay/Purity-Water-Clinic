@@ -61,7 +61,7 @@ export default function Header() {
       <header className={`header${scrolled ? ' is-scrolled' : ''}`}>
         <div className="container header__bar">
           <a href="#top" className="header__logo" aria-label="Purity Water Clinic home">
-            <img src={logo} alt="Purity Water Purifier Clinic" width="166" height="44" />
+            <img src={logo} alt="Purity Water Clinic" width="138" height="52" />
           </a>
 
           <nav className="header__nav" aria-label="Main">
@@ -116,7 +116,7 @@ export default function Header() {
       >
         <div className="drawer__head">
           <a href="#top" className="drawer__logo" aria-label="Purity Water Clinic home" onClick={close}>
-            <img src={logo} alt="Purity Water Purifier Clinic" width="144" height="38" />
+            <img src={logo} alt="Purity Water Clinic" width="106" height="40" />
           </a>
           <button
             type="button"

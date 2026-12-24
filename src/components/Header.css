@@ -29,7 +29,7 @@
 }
 
 .header__logo img {
-  height: 44px;
+  height: 52px;
   width: auto;
 }
 
@@ -83,7 +83,7 @@
   }
 
   .header__logo img {
-    height: 40px;
+    height: 46px;
   }
 
   .header__nav,
@@ -235,7 +235,7 @@
   }
 
   .drawer__logo img {
-    height: 36px;
+    height: 40px;
     width: auto;
   }
 
@@ -373,7 +373,7 @@
 
 @media (max-width: 420px) {
   .header__logo img {
-    height: 36px;
+    height: 40px;
   }
 }
 
